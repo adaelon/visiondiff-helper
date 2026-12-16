@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+exports/
+public/downloads/
+*.rofl
+*.log
+.env*
+.DS_Store

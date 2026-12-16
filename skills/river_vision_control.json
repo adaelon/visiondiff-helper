@@ -1,0 +1,24 @@
+{
+  "id": "river_vision_control",
+  "title": "圆某人式河道/龙团图权包络与口袋阵空间压缩",
+  "sourceTag": "BV1qhxx6MEC7 图权站位复盘蒸馏卡 v1",
+  "applicablePhases": ["objective_vision_pocket"],
+  "triggerDescription": "中后期大小龙刷新前 60 秒，双方围绕河道窄口、龙坑墙体与控制守卫争夺视野虚线包络。",
+  "principles": [
+    {
+      "id": "pink_ward_chokepoint_denial",
+      "name": "真眼卡河道口致盲敌方前出假眼",
+      "detail": "控制守卫一旦封死河道口草丛并致盲敌方假眼，敌方双C面对河道全是黑区，只能被迫向野区窄口退缩，形成被AOE覆盖的口袋阵。"
+    },
+    {
+      "id": "flank_fog_pocket",
+      "name": "侧翼盲区开团威胁半径",
+      "detail": "当敌方突进打野/上单处于我方视野虚线之外（迷雾潜伏），双C严禁贴近无视野墙体或龙坑背侧 1400 码以内。"
+    },
+    {
+      "id": "wide_corridor_unfold",
+      "name": "双C阵型展开宽度与安全退路",
+      "detail": "C位无闪现时必须提前站在宽口侧且保证撤退锚点耗时低于敌方突进截击耗时，并用真眼或远见改造点亮关键侧翼草丛。"
+    }
+  ]
+}

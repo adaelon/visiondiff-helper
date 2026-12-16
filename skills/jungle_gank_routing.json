@@ -1,0 +1,24 @@
+{
+  "id": "jungle_gank_routing",
+  "title": "前4分钟打野 +4补刀刷野路径与边路防Gank时间窗",
+  "sourceTag": "峡谷高分打野/上单防Gank蒸馏卡 v1",
+  "applicablePhases": ["early_lane_gank"],
+  "triggerDescription": "对局前 6 分钟，敌方打野完成半区连续刷野（补刀呈 +4 阶梯跳变）且边路兵线越过河道中线。",
+  "principles": [
+    {
+      "id": "camp_cs_clock",
+      "name": "+4补刀铁证锁死打野半区位置",
+      "detail": "每组野怪固定提供 4 补刀。打野 20 补刀（5组野）代表已清空下半区+F6+红Buff，下一秒必然在【抓上 / 抓中 / 控3分30秒河蟹】三选一。"
+    },
+    {
+      "id": "unjammed_approach_ward",
+      "name": "必保一条未被真眼致盲的河道预警线",
+      "detail": "当敌方上单在三角草布置控制守卫（真眼）时，继续往三角草插假眼会被立刻致盲失效；必须改插河道长草或独立像素草，避开 900 码反隐圈。"
+    },
+    {
+      "id": "wave_crash_retreat_budget",
+      "name": "撤退耗时必须小于敌方包夹截击耗时",
+      "detail": "无中路线权且我方打野在异侧半区时，压过河道后的退回安全线秒数必须比敌方打野截击秒数快至少 1.5 秒。"
+    }
+  ]
+}

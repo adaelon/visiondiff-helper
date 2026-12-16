@@ -1,0 +1,25 @@
+name: Build & Verify VisionDiffHelper.exe
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Compile native 31KB VisionDiffHelper.exe via built-in Windows csc.exe
+        shell: pwsh
+        run: ./helper/build.ps1
+      - name: Run 9-Tool MCP JSON-RPC Protocol Tests
+        run: npm test
+      - name: Upload Auditable Binary Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: VisionDiffHelper-win-x64
+          path: public/downloads/VisionDiffHelper.exe

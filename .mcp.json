@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "loltutor": {
+      "command": "node",
+      "args": ["mcp/loltutor_mcp.mjs"],
+      "env": {
+        "LOLTUTOR_PORT": "4173"
+      }
+    }
+  }
+}

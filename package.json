@@ -1,0 +1,13 @@
+{
+  "name": "visiondiff-helper",
+  "version": "1.0.0",
+  "description": "Auditable 31KB Windows LCU/ROFL Sync Helper & 9-Tool Model Context Protocol (MCP) Server for VisionDiff.com",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://visiondiff.com",
+  "scripts": {
+    "mcp:start": "node mcp/loltutor_mcp.mjs",
+    "helper:build": "powershell -NoProfile -ExecutionPolicy Bypass -File helper/build.ps1",
+    "test": "node --test tests/mcp_protocol.test.mjs"
+  }
+}
